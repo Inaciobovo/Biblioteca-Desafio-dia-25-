@@ -57,5 +57,35 @@ public class LivroService {
         }
     }
 
+    public void removerLivro(){
+        if (livros.isEmpty()) {
+            System.out.println("Nenhum livro cadastrado!");
+        }
+
+        System.out.println("=== LIVROS CADASTRADOS ===");
+
+        for(Livro livro: livros){
+            System.out.println(
+                    "ID: " + livro.getId()+
+                    "\nTITULO: " + livro.getTitulo()  +
+                    "\nAUTOR: " + livro.getAutor()
+            );
+
+            System.out.println("Digite o ID do livro que deseja remover: ");
+            int id = sc.nextInt();
+
+            Livro livroRemover = null;
+
+            for (Livro Livro : livros){
+                if(livro.getId() == id){
+                    livroRemover = livro;
+                    break;
+                }else{
+                    System.out.println("Livro nao encontrado");
+                }
+            }
+        }
+    }
+
 
 }

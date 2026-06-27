@@ -22,6 +22,7 @@ public class Main {
                     "1 - Cadastrar livro\n" +
                     "2 - Listar livros\n" +
                     "3 - Buscar livro por ID\n" +
+                    "4 - Remover livro\n" +
                     "0 - Sair\n" +
                     "=========================");
             System.out.print("Escolha: ");
@@ -42,6 +43,10 @@ public class Main {
                 case 3:
                     livroService.bucarLivro();
                     break;
+
+                case 4:
+                    livroService.removerLivro();
+                    System.out.println("Livro removido com sucesso!");
             }
 
         }
